@@ -13,6 +13,7 @@
 
 - 🎓 Licenciada en **Informática, mención Ingeniería de Sistemas** por la UMSA (2019 – 2024).
 - 💼 Trabajé como Desarrolladora Full Stack en **BtSoft** (2025 – 2026): APIs REST, interfaces en React y pruebas automatizadas para productos en producción.
+- 🧭 Coordiné a un equipo de **4 desarrolladores**: planificación, reparto de tareas, decisiones técnicas y revisión de código.
 - 👩‍🏫 Fui tutora en un bootcamp interno de programación básica, en dos ediciones: 6 graduados en la primera y 8 en la segunda.
 - 🏋️ Desarrollé el backend y el frontend de un sistema de gestión de gimnasios (web y escritorio), incluido el **control de acceso por reconocimiento facial**.
 - 🧪 Me interesa la calidad: escribo pruebas E2E con **Playwright** y trabajo con revisión de código en cada PR.
