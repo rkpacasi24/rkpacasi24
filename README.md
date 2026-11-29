@@ -45,7 +45,7 @@ Además: Sequelize · Zustand · React Router · i18next · Joi · JWT · Playwr
 | Proyecto | Qué es | Stack |
 |---|---|---|
 | [**Agenda de Eventos MBOS**](https://github.com/rkpacasi24/agenda-eventos-mbos) | Sistema para una institución con 19 ministerios: calendario, inventario y préstamos de equipos, requerimientos, PDF, estadísticas y roles. | PHP · Laravel 10 · Livewire · MySQL · Chart.js |
-| [**Store API**](https://github.com/rkpacasi24/store) | API REST de una tienda con arquitectura por capas (en desarrollo). | Node.js · Express 5 · Sequelize · MySQL |
+| **Store — tienda Full Stack** · [backend](https://github.com/rkpacasi24/store) · [frontend](https://github.com/rkpacasi24/storeFE) | API REST con arquitectura por capas y frontend en React (en desarrollo). | Node.js · Express 5 · Sequelize · MySQL · React |
 
 ### 🚀 Proyectos profesionales
 
