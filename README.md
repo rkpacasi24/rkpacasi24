@@ -1,0 +1,58 @@
+<h1 align="center">Hola, soy Romina Pacasi 👋</h1>
+<h3 align="center">Desarrolladora Full Stack · Node.js · React · TypeScript · PHP / Laravel</h3>
+
+<p align="center">
+  <a href="mailto:romina00pt@gmail.com"><img src="https://img.shields.io/badge/Email-romina00pt%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://rkpacasi24.github.io"><img src="https://img.shields.io/badge/Portafolio-rkpacasi24.github.io-222?style=flat&logo=githubpages&logoColor=white" alt="Portafolio"></a>
+</p>
+
+---
+
+### 🙋‍♀️ Sobre mí
+
+- 🎓 Licenciada en **Informática, mención Ingeniería de Sistemas** por la UMSA (2019 – 2024).
+- 💼 Trabajé como Desarrolladora Full Stack en **BtSoft** (2025 – 2026): APIs REST, interfaces en React y pruebas automatizadas para productos en producción.
+- 👩‍🏫 Fui tutora en un bootcamp interno de programación básica de 3 meses, con 12 estudiantes.
+- 🏋️ Hice gran parte del sistema de **cobro en cuotas** y del **reconocimiento facial** de un sistema de gestión de gimnasios (web y escritorio).
+- 🧪 Me interesa la calidad: escribo pruebas E2E con **Playwright** y trabajo con revisión de código en cada PR.
+- 🤖 Uso agentes de IA en mi flujo de desarrollo y testing.
+- 📍 La Paz, Bolivia · Español nativo · Inglés intermedio (B1).
+- 🔎 **Busco oportunidades como desarrolladora Frontend, Backend o Full Stack.**
+
+### 🛠️ Tecnologías
+
+**Backend**
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel" alt="Node.js, Express, PHP, Laravel" />
+</p>
+
+**Frontend**
+<p>
+  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,materialui,electron" alt="React, TypeScript, JavaScript, HTML, CSS, Tailwind, MUI, Electron" />
+</p>
+
+**Bases de datos, nube y herramientas**
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,dynamodb,sqlite,aws,docker,git,github,jira" alt="MySQL, PostgreSQL, DynamoDB, SQLite, AWS, Docker, Git, GitHub, Jira" />
+</p>
+
+Además: Sequelize · Zustand · React Router · i18next · Joi · JWT · Playwright · AWS Lambda · Nginx
+
+### 🚀 Proyectos en los que trabajé
+
+> Son proyectos profesionales con código privado; en mi [portafolio](https://rkpacasi24.github.io) cuento qué hice en cada uno.
+
+| Proyecto | Qué es | Stack |
+|---|---|---|
+| **Sistema de gestión de gimnasios** (4 gimnasios) | App web (SaaS) y de escritorio: clientes, planes, ventas, caja, control de acceso con reconocimiento facial y cobro en cuotas. | Node.js · Express · React · TypeScript · Electron · MariaDB · Playwright |
+| **LightPath** – plataforma de cursos | LMS con roles de administrador, docente y estudiante: cursos, lecciones, inscripciones y quizzes. | Node.js · Express · PostgreSQL · React · TypeScript · MUI |
+| **Sistema de gestión de eventos y tickets** | Backend serverless de eventos, áreas y tipos de entrada, con login por roles. | Node.js · AWS Lambda · DynamoDB · React |
+| **OpenMundo** – LMS de idiomas | Endpoints de grupos y reservas de clases, y microfrontends del panel del estudiante. | PHP · Laravel · React Native Web |
+
+### 📚 Aprendiendo ahora
+
+Arquitectura de software · Testing E2E · AWS
+
+### 📫 Contacto
+
+¿Tienes una oportunidad o un proyecto? Escríbeme a **romina00pt@gmail.com**.
