@@ -13,8 +13,8 @@
 
 - 🎓 Licenciada en **Informática, mención Ingeniería de Sistemas** por la UMSA (2019 – 2024).
 - 💼 Trabajé como Desarrolladora Full Stack en **BtSoft** (2025 – 2026): APIs REST, interfaces en React y pruebas automatizadas para productos en producción.
-- 👩‍🏫 Fui tutora en un bootcamp interno de programación básica de 3 meses, con 12 estudiantes.
-- 🏋️ Migré un sistema de gestión de gimnasios (web y escritorio) a un **monorepo unificado** y trabajé en todos sus módulos, incluido el **reconocimiento facial**.
+- 👩‍🏫 Fui tutora en un bootcamp interno de programación básica, en dos ediciones: 6 graduados en la primera y 8 en la segunda.
+- 🏋️ Desarrollé el backend y el frontend de un sistema de gestión de gimnasios (web y escritorio), incluido el **control de acceso por reconocimiento facial**.
 - 🧪 Me interesa la calidad: escribo pruebas E2E con **Playwright** y trabajo con revisión de código en cada PR.
 - 🤖 Uso agentes de IA en mi flujo de desarrollo y testing.
 - 📍 La Paz, Bolivia · Español nativo · Inglés intermedio (B1).
@@ -52,8 +52,9 @@ Además: Sequelize · Zustand · React Router · i18next · Joi · JWT · Playwr
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
-| **Sistema de gestión de gimnasios** (4 gimnasios) | App web (SaaS) y de escritorio. Migración a un monorepo unificado y funcionalidades en todos los módulos: clientes, planes, ventas, cobros, caja, personal y control de acceso con reconocimiento facial. | Node.js · Express · React · TypeScript · Electron · MariaDB · Playwright |
-| **Plataformas educativas (LMS)** | Cursos, lecciones, inscripciones, grupos y reservas de clases, con roles de administrador, docente y estudiante. | Node.js · Express · PostgreSQL · PHP · Laravel · React · TypeScript |
+| **Sistema de gestión de gimnasios** (5 gimnasios en La Paz) | App web (SaaS) y de escritorio: clientes y planes, ventas y cobros en cuotas, caja y gastos, control de acceso con reconocimiento facial, personal, usuarios y reportes. | Node.js · Express · React · TypeScript · Electron · MariaDB · Playwright |
+| **Plataforma de cursos en línea (LMS)** | Login con JWT, roles de administrador, docente y estudiante, y módulos de cursos, lecciones e inscripciones. | Node.js · Express · PostgreSQL · React · TypeScript |
+| **Plataforma educativa internacional de idiomas** | Implementación de nuevas funcionalidades (grupos, reservas de clases y panel del estudiante) y corrección de bugs. | PHP · Laravel · React Native · TypeScript · MySQL |
 | **Sistema de eventos y venta de entradas** | Backend serverless de eventos, áreas y tipos de entrada, con login por roles. | Node.js · AWS Lambda · DynamoDB |
 
 ### 📚 Aprendiendo ahora
