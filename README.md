@@ -38,9 +38,16 @@
 
 Además: Sequelize · Zustand · React Router · i18next · Joi · JWT · Playwright · AWS Lambda · Nginx
 
-### 🚀 Proyectos en los que trabajé
+### 📂 Proyectos personales
 
-> Son proyectos profesionales con código privado; en mi [portafolio](https://rkpacasi24.github.io) cuento qué hice en cada uno.
+| Proyecto | Qué es | Stack |
+|---|---|---|
+| [**Agenda de Eventos MBOS**](https://github.com/rkpacasi24/agenda-eventos-mbos) | Sistema para una institución con 19 ministerios: calendario, inventario y préstamos de equipos, requerimientos, PDF, estadísticas y roles. | PHP · Laravel 10 · Livewire · MySQL · Chart.js |
+| [**Store API**](https://github.com/rkpacasi24/store) | API REST de una tienda con arquitectura por capas (en desarrollo). | Node.js · Express 5 · Sequelize · MySQL |
+
+### 🚀 Proyectos profesionales
+
+> Código privado de la empresa; en mi [portafolio](https://rkpacasi24.github.io) cuento qué hice en cada uno.
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
