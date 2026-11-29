@@ -3,6 +3,7 @@
 
 <p align="center">
   <a href="mailto:romina00pt@gmail.com"><img src="https://img.shields.io/badge/Email-romina00pt%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/romina-pacasi-696a48370/"><img src="https://img.shields.io/badge/LinkedIn-Romina%20Pacasi-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://rkpacasi24.github.io"><img src="https://img.shields.io/badge/Portafolio-rkpacasi24.github.io-222?style=flat&logo=githubpages&logoColor=white" alt="Portafolio"></a>
 </p>
 
@@ -62,4 +63,4 @@ Arquitectura de software · Testing E2E · AWS
 
 ### 📫 Contacto
 
-¿Tienes una oportunidad o un proyecto? Escríbeme a **romina00pt@gmail.com**.
+¿Tienes una oportunidad o un proyecto? Escríbeme a **romina00pt@gmail.com** o por [LinkedIn](https://www.linkedin.com/in/romina-pacasi-696a48370/).
